@@ -1,0 +1,122 @@
+[
+  {
+    "code": "IND",
+    "name": "India",
+    "currency_code": "INR",
+    "currency_symbol": "₹",
+    "usd_to_home": 84.5,
+    "notes": "Indian Rupee baseline (reference rate; verify against live RBI reference rate).",
+    "source_name": "Reserve Bank of India (RBI) Reference Rate",
+    "source_url": "https://www.rbi.org.in/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government"
+  },
+  {
+    "code": "NGA",
+    "name": "Nigeria",
+    "currency_code": "NGN",
+    "currency_symbol": "₦",
+    "usd_to_home": 1540.0,
+    "notes": "Nigerian Naira seeded FX baseline (highly volatile; always verify live CBN rate).",
+    "source_name": "Central Bank of Nigeria (CBN)",
+    "source_url": "https://www.cbn.gov.ng/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "CHN",
+    "name": "China",
+    "currency_code": "CNY",
+    "currency_symbol": "¥",
+    "usd_to_home": 7.28,
+    "notes": "Chinese Yuan seeded reference rate.",
+    "source_name": "People's Bank of China / CFETS",
+    "source_url": "https://www.chinamoney.com.cn/english/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "VNM",
+    "name": "Vietnam",
+    "currency_code": "VND",
+    "currency_symbol": "₫",
+    "usd_to_home": 25350.0,
+    "notes": "Vietnamese Dong seeded reference rate.",
+    "source_name": "State Bank of Vietnam",
+    "source_url": "https://www.sbv.gov.vn/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "NPL",
+    "name": "Nepal",
+    "currency_code": "NPR",
+    "currency_symbol": "रू",
+    "usd_to_home": 135.2,
+    "notes": "Nepalese Rupee seeded reference rate (pegged at ~1.60 NPR/INR).",
+    "source_name": "Nepal Rastra Bank",
+    "source_url": "https://www.nrb.org.np/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government"
+  },
+  {
+    "code": "BGD",
+    "name": "Bangladesh",
+    "currency_code": "BDT",
+    "currency_symbol": "৳",
+    "usd_to_home": 119.5,
+    "notes": "Bangladeshi Taka seeded reference rate.",
+    "source_name": "Bangladesh Bank",
+    "source_url": "https://www.bb.org.bd/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "PAK",
+    "name": "Pakistan",
+    "currency_code": "PKR",
+    "currency_symbol": "Rs",
+    "usd_to_home": 278.5,
+    "notes": "Pakistani Rupee seeded reference rate.",
+    "source_name": "State Bank of Pakistan",
+    "source_url": "https://www.sbp.org.pk/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "PHL",
+    "name": "Philippines",
+    "currency_code": "PHP",
+    "currency_symbol": "₱",
+    "usd_to_home": 58.2,
+    "notes": "Philippine Peso seeded reference rate.",
+    "source_name": "Bangko Sentral ng Pilipinas",
+    "source_url": "https://www.bsp.gov.ph/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "BRA",
+    "name": "Brazil",
+    "currency_code": "BRL",
+    "currency_symbol": "R$",
+    "usd_to_home": 5.85,
+    "notes": "Brazilian Real seeded reference rate.",
+    "source_name": "Banco Central do Brasil",
+    "source_url": "https://www.bcb.gov.br/en",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "USA_HOME",
+    "name": "United States",
+    "currency_code": "USD",
+    "currency_symbol": "$",
+    "usd_to_home": 1.0,
+    "notes": "US Dollar home baseline.",
+    "source_name": "Federal Reserve H.10 FX Rates",
+    "source_url": "https://www.federalreserve.gov/releases/h10/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government"
+  }
+]

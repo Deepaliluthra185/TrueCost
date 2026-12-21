@@ -1,0 +1,38 @@
+{
+  "usa": {
+    "title": "File:Tech Tower lawn.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Tech_Tower_lawn.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:JJonahJackalope\" title=\"User:JJonahJackalope\">JJonahJackalope</a>"
+  },
+  "deu": {
+    "title": "File:Aachen RWTH Hauptgebaeude.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Aachen_RWTH_Hauptgebaeude.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Kolling\" class=\"extiw\" title=\"de:Benutzer:Kolling\">Lokilech</a>"
+  },
+  "can": {
+    "title": "File:University College, University of Toronto, Canada.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:University_College,_University_of_Toronto,_Canada.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:BeautifulWaters&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:BeautifulWaters (page does not exist)\">BeautifulWaters</a>"
+  },
+  "gbr": {
+    "title": "File:UK-2014-Oxford-Worcester College 02.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:UK-2014-Oxford-Worcester_College_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Godot13\" title=\"User:Godot13\">Godot13</a>"
+  },
+  "aus": {
+    "title": "File:University of Sydney Main Quadrangle.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:University_of_Sydney_Main_Quadrangle.jpg",
+    "license": "Public domain",
+    "artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:KittySaturn~commonswiki\" title=\"User:KittySaturn~commonswiki\">KittySaturn~commonswiki</a> assumed (based on copyright claims)."
+  },
+  "irl": {
+    "title": "File:Trinity College - Campanile & Parliament Square (49539954323).jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Trinity_College_-_Campanile_%26_Parliament_Square_(49539954323).jpg",
+    "license": "CC BY 2.0",
+    "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/83136374@N05\">Ajay Suresh</a> from New York, NY, USA"
+  }
+}

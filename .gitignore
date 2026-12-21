@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+frontend/.next/
+frontend/out/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.local
+.env*.local
+
+# Local runtime DBs & caches
+database/truecost_local.db
+database/truecost_local.db-journal
+database/truecost_local.db-wal
+.pytest_cache/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
