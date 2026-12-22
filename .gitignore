@@ -24,3 +24,7 @@ database/truecost_local.db-wal
 Thumbs.db
 .vscode/
 .idea/
+
+# Embarko local deploy packaging artifacts
+embarko-app/
+*.tar.gz
