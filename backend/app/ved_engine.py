@@ -328,7 +328,35 @@ async def _call_llm_provider(
     if not settings.llm_api_key or settings.llm_provider in ("none", ""):
         return None
     try:
-        if settings.llm_provider == "anthropic":
+        if settings.llm_provider == "gemini":
+            # Native Google Gemini REST API (key sent via header, never in URL logs)
+            url = (
+                "https://generativelanguage.googleapis.com/v1beta/models/"
+                f"{settings.gemini_model}:generateContent"
+            )
+            async with httpx.AsyncClient(timeout=25.0) as client:
+                resp = await client.post(
+                    url,
+                    headers={
+                        "x-goog-api-key": settings.llm_api_key,
+                        "content-type": "application/json",
+                    },
+                    json={
+                        "systemInstruction": {"parts": [{"text": system_prompt}]},
+                        "contents": [{"role": "user", "parts": [{"text": user_message}]}],
+                        "generationConfig": {"temperature": 0.1, "maxOutputTokens": 600},
+                    },
+                )
+                resp.raise_for_status()
+                data = resp.json()
+                candidates = data.get("candidates") or []
+                if candidates:
+                    parts = candidates[0].get("content", {}).get("parts") or []
+                    text = "".join(p.get("text", "") for p in parts).strip()
+                    if text:
+                        return text
+                return None
+        elif settings.llm_provider == "anthropic":
             async with httpx.AsyncClient(timeout=20.0) as client:
                 resp = await client.post(
                     "https://api.anthropic.com/v1/messages",

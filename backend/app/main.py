@@ -36,10 +36,12 @@ app.include_router(ved.router)
 
 @app.get("/health", tags=["health"])
 def health_check() -> dict:
+    llm_active = bool(settings.llm_api_key and settings.llm_provider != "none")
     return {
         "status": "ok",
         "service": "truecost-api",
-        "llm_mode": "llm_rag" if (settings.llm_api_key and settings.llm_provider != "none") else "deterministic_rag",
+        "llm_mode": "llm_rag" if llm_active else "deterministic_rag",
+        "llm_provider": settings.llm_provider if llm_active else "none",
     }
 
 

@@ -47,8 +47,9 @@ class Settings:
     seeds_dir: Path = ROOT_DIR / "database" / "seeds"
     llm_provider: str = os.getenv("LLM_PROVIDER", "none").lower()
     llm_api_key: str = os.getenv("LLM_API_KEY", "")
-    llm_model: str = os.getenv("LLM_MODEL", "gpt-4o-mini")
+    llm_model: str = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
     llm_base_url: str = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1")
+    gemini_model: str = os.getenv("GEMINI_MODEL") or os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
     anthropic_model: str = os.getenv("ANTHROPIC_MODEL", "claude-3-5-sonnet-20241022")
 
 
