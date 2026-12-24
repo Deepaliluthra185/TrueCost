@@ -169,7 +169,7 @@ export function HeroShowcase({
 
         {/* Symmetric 7-visible Arched Fan Carousel cycling smoothly through all 11 campuses */}
         <div
-          className="relative mx-auto mt-12 h-[315px] w-full max-w-[1200px] overflow-x-clip sm:h-[345px]"
+          className="relative z-0 isolate mx-auto mt-12 h-[315px] w-full max-w-[1200px] overflow-x-clip sm:h-[345px]"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
@@ -195,7 +195,7 @@ export function HeroShowcase({
                 ? 0.69
                 : 0.55;
               const opacity = hidden ? 0 : isCenter ? 1 : 0.92 - abs * 0.14;
-              const zIndex = hidden ? 0 : 30 - abs * 5;
+              const zIndex = hidden ? 0 : 20 - abs * 3;
               const c = countryFor(p.country_code);
 
               return (
