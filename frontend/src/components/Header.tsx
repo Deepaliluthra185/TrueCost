@@ -1,85 +1,123 @@
 "use client";
 
-import { BookOpen, MessageSquareText, Users } from "lucide-react";
+import { MessageSquareText, Users } from "lucide-react";
+import { ProfileMenu } from "./ProfileMenu";
 
 export type WorkspaceSection = "decision" | "community";
 
 interface HeaderProps {
   activeSection: WorkspaceSection;
   onChangeSection: (section: WorkspaceSection) => void;
+  onJumpToPlanner: () => void;
   onOpenVed: () => void;
+  onOpenSources?: () => void;
+  activeCountryName?: string;
+  activeOriginCode?: string;
+  activeProgramLabel?: string;
   vedOpen: boolean;
 }
 
 export function Header({
   activeSection,
   onChangeSection,
+  onJumpToPlanner,
   onOpenVed,
+  onOpenSources,
+  activeCountryName,
+  activeOriginCode,
+  activeProgramLabel,
   vedOpen,
 }: HeaderProps) {
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-900/10 bg-[#F5F6F3]/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-4 px-5 py-3.5 sm:px-8">
+    <header className="sticky top-0 z-30 border-b border-[#705236]/15 bg-[#F7F2E8]/85 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-[1240px] items-center justify-between gap-4 px-5 py-3 sm:px-8">
+        {/* TrueCost Eagle Logo + Serif Wordmark */}
         <button
           type="button"
-          onClick={() => onChangeSection("decision")}
-          className="flex shrink-0 items-center gap-2.5 text-left"
+          onClick={() => {
+            onChangeSection("decision");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
+          className="flex shrink-0 items-center gap-2.5 text-left group"
         >
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#1B4332] text-white">
-            <BookOpen className="h-4 w-4" />
-          </div>
-          <div>
-            <span className="block font-serif text-lg font-semibold leading-tight tracking-tight text-slate-900">
+          <img
+            src="/truecost-mark.png"
+            alt="TrueCost eagle mark"
+            className="h-9 w-9 shrink-0 object-contain tc-transition group-hover:scale-105"
+          />
+          <div className="leading-tight">
+            <span className="block font-serif text-xl font-semibold tracking-tight text-[#231811]">
               TrueCost
             </span>
-            <p className="hidden text-[11px] leading-tight text-slate-500 md:block">
-              Cost-First Study Abroad &amp; Loan Planner
-            </p>
+            <span className="hidden text-[9px] font-medium uppercase tracking-[0.2em] text-[#7D6B5A] sm:block">
+              Study Abroad Co-Pilot
+            </span>
           </div>
         </button>
 
-        <div className="flex shrink-0 items-center gap-2.5">
-          <nav
-            aria-label="Primary navigation"
-            className="inline-flex shrink-0 items-center gap-0.5 rounded-xl border border-slate-900/10 bg-white/80 p-1 backdrop-blur-sm"
+        {/* Center Nav Pills */}
+        <nav
+          aria-label="Primary navigation"
+          className="inline-flex shrink-0 items-center gap-1 rounded-full border border-[#705236]/18 bg-[#FFFCF5]/80 p-1 backdrop-blur-md shadow-sm"
+        >
+          <button
+            type="button"
+            onClick={() => {
+              onChangeSection("decision");
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
+            className={`inline-flex shrink-0 items-center whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-medium tc-transition ${
+              activeSection === "decision"
+                ? "bg-[#1E4D3B] text-[#FDF8EE] shadow-sm"
+                : "text-[#5E4B3B] hover:text-[#231811]"
+            }`}
           >
-            <button
-              type="button"
-              onClick={() => onChangeSection("decision")}
-              className={`inline-flex shrink-0 items-center whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-medium tc-transition ${
-                activeSection === "decision"
-                  ? "bg-[#1B4332] text-white"
-                  : "text-slate-600 hover:text-slate-900"
-              }`}
-            >
-              Planner
-            </button>
-            <button
-              type="button"
-              onClick={() => onChangeSection("community")}
-              className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-medium tc-transition ${
-                activeSection === "community"
-                  ? "bg-[#1B4332] text-white"
-                  : "text-slate-600 hover:text-slate-900"
-              }`}
-            >
-              <Users className="h-3.5 w-3.5 shrink-0" />
-              <span>Alumni &amp; Q&amp;A</span>
-            </button>
-          </nav>
+            Explore
+          </button>
+          <button
+            type="button"
+            onClick={onJumpToPlanner}
+            className="hidden shrink-0 items-center whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-medium text-[#5E4B3B] tc-transition hover:bg-[#EFE7D8]/70 hover:text-[#231811] sm:inline-flex"
+          >
+            Planner
+          </button>
+          <button
+            type="button"
+            onClick={() => onChangeSection("community")}
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-medium tc-transition ${
+              activeSection === "community"
+                ? "bg-[#1E4D3B] text-[#FDF8EE] shadow-sm"
+                : "text-[#5E4B3B] hover:text-[#231811]"
+            }`}
+          >
+            <Users className="h-3.5 w-3.5 shrink-0" />
+            <span>Alumni &amp; Q&amp;A</span>
+          </button>
+        </nav>
 
+        {/* Right Actions: Ask Ved + User Profile */}
+        <div className="flex shrink-0 items-center gap-2.5">
           <button
             type="button"
             onClick={onOpenVed}
-            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl border px-3.5 py-2 text-xs font-medium tc-transition ${
+            className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2 text-xs font-semibold tc-transition ${
               vedOpen
-                ? "border-[#0F4C5C] bg-[#0F4C5C] text-white"
-                : "border-slate-900/15 bg-white/90 text-slate-800 hover:border-[#0F4C5C]/40 hover:text-[#0F4C5C]"
+                ? "border border-[#8C5E35]/40 bg-[#EFE7D8] text-[#231811]"
+                : "brand-btn"
             }`}
           >
             <MessageSquareText className="h-3.5 w-3.5 shrink-0" />
             <span>Ask Ved</span>
           </button>
+
+          <ProfileMenu
+            activeCountryName={activeCountryName}
+            activeOriginCode={activeOriginCode}
+            activeProgramLabel={activeProgramLabel}
+            onOpenSources={onOpenSources}
+            onOpenVed={onOpenVed}
+            onOpenCommunity={() => onChangeSection("community")}
+          />
         </div>
       </div>
     </header>

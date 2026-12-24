@@ -118,5 +118,77 @@
     "source_url": "https://www.federalreserve.gov/releases/h10/",
     "last_updated": "2026-01-15",
     "confidence_level": "Government"
+  },
+  {
+    "code": "LKA",
+    "name": "Sri Lanka",
+    "currency_code": "LKR",
+    "currency_symbol": "Rs ",
+    "usd_to_home": 296.0,
+    "notes": "Sri Lankan Rupee seeded reference rate.",
+    "source_name": "Central Bank of Sri Lanka",
+    "source_url": "https://www.cbsl.gov.lk/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "IDN",
+    "name": "Indonesia",
+    "currency_code": "IDR",
+    "currency_symbol": "Rp",
+    "usd_to_home": 16150.0,
+    "notes": "Indonesian Rupiah seeded reference rate.",
+    "source_name": "Bank Indonesia",
+    "source_url": "https://www.bi.go.id/en/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "MYS",
+    "name": "Malaysia",
+    "currency_code": "MYR",
+    "currency_symbol": "RM",
+    "usd_to_home": 4.48,
+    "notes": "Malaysian Ringgit seeded reference rate.",
+    "source_name": "Bank Negara Malaysia",
+    "source_url": "https://www.bnm.gov.my/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "GBR_HOME",
+    "name": "United Kingdom",
+    "currency_code": "GBP",
+    "currency_symbol": "£",
+    "usd_to_home": 0.787,
+    "notes": "British Pound Sterling seeded reference rate.",
+    "source_name": "Bank of England",
+    "source_url": "https://www.bankofengland.co.uk/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government"
+  },
+  {
+    "code": "KOR_HOME",
+    "name": "South Korea",
+    "currency_code": "KRW",
+    "currency_symbol": "₩",
+    "usd_to_home": 1385.0,
+    "notes": "South Korean Won seeded reference rate.",
+    "source_name": "Bank of Korea",
+    "source_url": "https://www.bok.or.kr/eng/main/main.do",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Estimate"
+  },
+  {
+    "code": "JPN_HOME",
+    "name": "Japan",
+    "currency_code": "JPY",
+    "currency_symbol": "¥",
+    "usd_to_home": 150.9,
+    "notes": "Japanese Yen seeded reference rate.",
+    "source_name": "Bank of Japan",
+    "source_url": "https://www.boj.or.jp/en/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government"
   }
 ]

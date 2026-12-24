@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TrueCost — Commission-Free Education Loan & Total Cost Co-Pilot",
+  title: "TrueCost — Study Abroad Co-Pilot",
   description:
-    "Institutional, source-cited Total Cost, loan repayment ranking, ROI trajectory, and risk analysis for international STEM students.",
+    "Calculate real year-by-year study-abroad costs, discover scholarships, compare commission-free education loans, and stress-test repayment risk.",
+  icons: {
+    icon: "/truecost-mark.png",
+  },
 };
 
 export default function RootLayout({
@@ -14,7 +17,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="font-sans antialiased bg-[#F6F7F5] text-[#111827] selection:bg-[#1B4332]/15 selection:text-[#1B4332]">
+      <body className="font-sans antialiased bg-[#F7F2E8] text-[#231811] selection:bg-[#1E4D3B]/20 selection:text-[#1E4D3B] overflow-x-hidden">
         {children}
       </body>
     </html>

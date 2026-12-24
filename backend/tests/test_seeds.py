@@ -13,8 +13,8 @@ from ingestion.loader import run_audit
 def test_seed_verification_passes_with_zero_errors() -> None:
     errors, counts = verify_all()
     assert errors == [], f"Seed verification failed: {errors}"
-    assert counts["countries"] == 6
-    assert counts["programs"] >= 30
+    assert counts["countries"] >= 16
+    assert counts["programs"] >= 140
     assert counts["loan_products_commission_free"] >= 9
     assert counts["loan_products_sponsored_segregated"] == 1
 

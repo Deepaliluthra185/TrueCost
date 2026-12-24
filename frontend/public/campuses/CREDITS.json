@@ -34,5 +34,35 @@
     "page_url": "https://commons.wikimedia.org/wiki/File:Trinity_College_-_Campanile_%26_Parliament_Square_(49539954323).jpg",
     "license": "CC BY 2.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/83136374@N05\">Ajay Suresh</a> from New York, NY, USA"
+  },
+  "tum": {
+    "title": "File:TUM-Audimax.JPG",
+    "page_url": "https://commons.wikimedia.org/wiki/File:TUM-Audimax.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Christoph Riedl (<a href=\"https://en.wikipedia.org/wiki/User:BZer0\" class=\"extiw\" title=\"en:User:BZer0\">BZer0</a> at en.wikipedia)"
+  },
+  "ubc": {
+    "title": "File:UBC-Main-Mall.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:UBC-Main-Mall.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Xicotencatl\" title=\"User:Xicotencatl\">Xicotencatl</a>"
+  },
+  "imperial": {
+    "title": "File:Queen's Tower, Imperial College London.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Queen%27s_Tower,_Imperial_College_London.jpg",
+    "license": "CC BY 2.0",
+    "artist": "<a href=\"//www.flickr.com/people/87347455@N00\" class=\"extiw\" title=\"flickruser:87347455@N00\">Chris Sampson</a>"
+  },
+  "melbourne": {
+    "title": "File:Old Quad colonnade University of Melbourne 2018.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Old_Quad_colonnade_University_of_Melbourne_2018.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Gracchus250&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Gracchus250 (page does not exist)\">Gracchus250</a>"
+  },
+  "uiuc": {
+    "title": "File:UIUC Main Quad.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:UIUC_Main_Quad.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Dschwen\" title=\"User:Dschwen\">Daniel Schwen</a>"
   }
 }

@@ -18,6 +18,7 @@ database/truecost_local.db-journal
 database/truecost_local.db-wal
 .pytest_cache/
 *.log
+*.tsbuildinfo
 
 # OS / Editor
 .DS_Store

@@ -96,27 +96,27 @@ export function getRiskStyles(level: RiskLevel): {
 } {
   if (level === "Green") {
     return {
-      bg: "bg-[#ECF5F1]",
-      fg: "text-[#1E6B52]",
-      border: "border-[#1E6B52]/25",
-      dot: "bg-[#1E6B52]",
+      bg: "bg-[#E7F2EC]",
+      fg: "text-[#1A4D38]",
+      border: "border-[#1A4D38]/28",
+      dot: "bg-[#1E6B4B]",
       label: "Low Risk",
     };
   }
   if (level === "Yellow") {
     return {
-      bg: "bg-[#FAF5E8]",
-      fg: "text-[#8C6112]",
-      border: "border-[#8C6112]/25",
-      dot: "bg-[#8C6112]",
+      bg: "bg-[#FBF1DE]",
+      fg: "text-[#7A4F12]",
+      border: "border-[#A67322]/32",
+      dot: "bg-[#B8821E]",
       label: "Moderate Risk",
     };
   }
   return {
-    bg: "bg-[#F9EFEF]",
-    fg: "text-[#8F2D2D]",
-    border: "border-[#8F2D2D]/25",
-    dot: "bg-[#8F2D2D]",
+    bg: "bg-[#F8EAE8]",
+    fg: "text-[#7C2323]",
+    border: "border-[#993333]/28",
+    dot: "bg-[#9E2A2B]",
     label: "High Risk",
   };
 }
@@ -135,6 +135,26 @@ export function countryFlagLabel(code: string): string {
       return "AU";
     case "IRL":
       return "IE";
+    case "NLD":
+      return "NL";
+    case "FRA":
+      return "FR";
+    case "SGP":
+      return "SG";
+    case "NZL":
+      return "NZ";
+    case "CHE":
+      return "CH";
+    case "SWE":
+      return "SE";
+    case "ITA":
+      return "IT";
+    case "JPN":
+      return "JP";
+    case "KOR":
+      return "KR";
+    case "ARE":
+      return "AE";
     default:
       return code;
   }

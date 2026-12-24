@@ -197,10 +197,15 @@ def test_campus_photos_are_mapped_per_exact_university_id() -> None:
     with_photos = {p.id: p.campus_image_path for p in programs if p.campus_image_path}
     assert with_photos == {
         "usa-gatech-mscs": "/campuses/usa.jpg",
+        "usa-uiuc-bs-cs": "/campuses/uiuc.jpg",
         "deu-rwth-msmech": "/campuses/deu.jpg",
+        "deu-tum-mscs": "/campuses/tum.jpg",
         "can-utoronto-meng": "/campuses/can.jpg",
+        "can-ubc-bcom": "/campuses/ubc.jpg",
         "gbr-oxford-mpp": "/campuses/gbr.jpg",
+        "gbr-imperial-msc-cs": "/campuses/imperial.jpg",
         "aus-usyd-health": "/campuses/aus.jpg",
+        "aus-unimelb-mcs": "/campuses/melbourne.jpg",
         "irl-tcd-msc-ds": "/campuses/irl.jpg",
     }
 

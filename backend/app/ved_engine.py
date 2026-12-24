@@ -137,7 +137,7 @@ def _deterministic_reply(
         }
         return refusals[lang], citations[:3], True
 
-    # 1. Country comparison queries across all 6 supported countries
+    # 1. Country comparison queries across all 16 supported countries
     mentioned = []
     if any(k in lower for k in ("usa", "us ", "united states", "america", "अमेरिका", "ਅਮਰੀਕਾ")):
         mentioned.append("USA")
@@ -151,6 +151,26 @@ def _deterministic_reply(
         mentioned.append("AUS")
     if any(k in lower for k in ("ireland", "dublin", "irl", "आयरलैंड", "ਆਇਰਲੈਂਡ")):
         mentioned.append("IRL")
+    if any(k in lower for k in ("netherlands", "holland", "dutch", "amsterdam", "delft", "nld")):
+        mentioned.append("NLD")
+    if any(k in lower for k in ("france", "french", "paris", "fra")):
+        mentioned.append("FRA")
+    if any(k in lower for k in ("singapore", "sgp", "nus", "ntu")):
+        mentioned.append("SGP")
+    if any(k in lower for k in ("new zealand", "auckland", "nzl")):
+        mentioned.append("NZL")
+    if any(k in lower for k in ("switzerland", "swiss", "zurich", "eth", "epfl", "che")):
+        mentioned.append("CHE")
+    if any(k in lower for k in ("sweden", "swedish", "stockholm", "kth", "swe")):
+        mentioned.append("SWE")
+    if any(k in lower for k in ("italy", "italian", "milan", "turin", "ita", "polimi")):
+        mentioned.append("ITA")
+    if any(k in lower for k in ("japan", "japanese", "tokyo", "kyoto", "jpn")):
+        mentioned.append("JPN")
+    if any(k in lower for k in ("korea", "korean", "seoul", "kaist", "kor")):
+        mentioned.append("KOR")
+    if any(k in lower for k in ("uae", "dubai", "abu dhabi", "emirates", "are")):
+        mentioned.append("ARE")
 
     if len(mentioned) >= 2:
         a, b = _build_country_comparison_summary(repo, mentioned[0], mentioned[1], loan_amount_inr, tenure_years)

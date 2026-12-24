@@ -30,8 +30,8 @@ def test_health_and_catalog(tmp_path: Path) -> None:
         cat = client.get("/api/catalog")
         assert cat.status_code == 200
         data = cat.json()
-        assert len(data["countries"]) == 6
-        assert len(data["programs"]) >= 30
+        assert len(data["countries"]) >= 16
+        assert len(data["programs"]) >= 140
         assert all(not x["is_sponsored"] for x in data["lenders_commission_free"])
         assert all(x["is_sponsored"] for x in data["lenders_sponsored_segregated"])
     finally:

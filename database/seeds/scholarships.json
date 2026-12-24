@@ -5,8 +5,19 @@
     "category": "Government",
     "name": "Fulbright-Nehru Master's Fellowships",
     "provider": "USIEF / U.S. Dept. of State",
-    "degree_levels": ["Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "MBA & Management", "Finance, Accounting & B.Com / Econ", "Public Policy & Law", "Health & Biosciences"],
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 45000,
     "award_max_usd": 95000,
     "award_display": "Full / Partial Tuition + Living Stipend",
@@ -24,8 +35,17 @@
     "category": "Merit",
     "name": "University Graduate Dean's Merit / Assistantship",
     "provider": "Participating U.S. Universities (TA/RA/GA)",
-    "degree_levels": ["Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Health & Biosciences", "Finance, Accounting & B.Com / Econ"],
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ"
+    ],
     "award_min_usd": 5000,
     "award_max_usd": 30000,
     "award_display": "$5,000 – $30,000/yr (or partial tuition waiver)",
@@ -43,8 +63,18 @@
     "category": "Need-Based",
     "name": "AAUW International Fellowships",
     "provider": "American Association of University Women",
-    "degree_levels": ["Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Public Policy & Law", "Health & Biosciences", "Finance, Accounting & B.Com / Econ"],
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Public Policy & Law",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ"
+    ],
     "award_min_usd": 20000,
     "award_max_usd": 25000,
     "award_display": "$20,000 – $25,000 (Master's/First Professional)",
@@ -62,8 +92,17 @@
     "category": "University",
     "name": "International Undergraduate Merit & Need Awards",
     "provider": "U.S. Universities (Institution-Specific)",
-    "degree_levels": ["Bachelors"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Finance, Accounting & B.Com / Econ", "Public Policy & Law", "Health & Biosciences"],
+    "degree_levels": [
+      "Bachelors"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 10000,
     "award_max_usd": 45000,
     "award_display": "$10,000 – $45,000/yr",
@@ -81,8 +120,17 @@
     "category": "Government",
     "name": "DAAD Study Scholarships (All Disciplines / STEM)",
     "provider": "German Academic Exchange Service (DAAD)",
-    "degree_levels": ["Masters"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Public Policy & Law", "Health & Biosciences", "Finance, Accounting & B.Com / Econ"],
+    "degree_levels": [
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Public Policy & Law",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ"
+    ],
     "award_min_usd": 11800,
     "award_max_usd": 24000,
     "award_display": "€934–€992/mo stipend + travel & insurance",
@@ -100,8 +148,20 @@
     "category": "University",
     "name": "Deutschlandstipendium",
     "provider": "German Federal Govt. & Partner Universities",
-    "degree_levels": ["Bachelors", "Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "MBA & Management", "Finance, Accounting & B.Com / Econ", "Public Policy & Law", "Health & Biosciences"],
+    "degree_levels": [
+      "Bachelors",
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 3900,
     "award_max_usd": 7800,
     "award_display": "€300/month (€3,600/yr, renewable)",
@@ -119,8 +179,16 @@
     "category": "University",
     "name": "TUM Tuition Fee Waiver / Merit Scholarship",
     "provider": "Technical University of Munich",
-    "degree_levels": ["Masters", "Bachelors"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Health & Biosciences"],
+    "degree_levels": [
+      "Masters",
+      "Bachelors"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 6500,
     "award_max_usd": 26000,
     "award_display": "Up to €6,000/semester tuition waiver",
@@ -138,8 +206,18 @@
     "category": "Government",
     "name": "EduCanada / Provincial Graduate Scholarships (OGS)",
     "provider": "Ontario / Provincial Govts. & Universities",
-    "degree_levels": ["Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Health & Biosciences", "Finance, Accounting & B.Com / Econ", "Public Policy & Law"],
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law"
+    ],
     "award_min_usd": 7300,
     "award_max_usd": 14600,
     "award_display": "C$10,000 – C$15,000/yr (e.g., OGS)",
@@ -157,8 +235,19 @@
     "category": "Merit",
     "name": "University International Entrance & Dean's Awards",
     "provider": "U of T / Waterloo / UBC / UAlberta",
-    "degree_levels": ["Bachelors", "Masters", "MBA / PG", "Diploma / Other"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "MBA & Management", "Finance, Accounting & B.Com / Econ"],
+    "degree_levels": [
+      "Bachelors",
+      "Masters",
+      "MBA / PG",
+      "Diploma / Other"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ"
+    ],
     "award_min_usd": 3000,
     "award_max_usd": 18000,
     "award_display": "C$4,000 – C$25,000 entrance award",
@@ -176,8 +265,19 @@
     "category": "Government",
     "name": "Chevening Scholarships (UK Government)",
     "provider": "UK Foreign, Commonwealth & Development Office",
-    "degree_levels": ["Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "MBA & Management", "Finance, Accounting & B.Com / Econ", "Public Policy & Law", "Health & Biosciences"],
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 45000,
     "award_max_usd": 75000,
     "award_display": "Full Tuition + Monthly Living Stipend + Flights",
@@ -195,8 +295,18 @@
     "category": "Government",
     "name": "GREAT Scholarships (British Council)",
     "provider": "British Council & Participating UK Universities",
-    "degree_levels": ["Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Finance, Accounting & B.Com / Econ", "Public Policy & Law", "Health & Biosciences"],
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 12700,
     "award_max_usd": 12700,
     "award_display": "£10,000 toward 1-year tuition",
@@ -214,8 +324,16 @@
     "category": "Need-Based",
     "name": "Commonwealth Shared / Master's Scholarships",
     "provider": "Commonwealth Scholarship Commission (CSC)",
-    "degree_levels": ["Masters"],
-    "field_categories": ["Public Policy & Law", "Health & Biosciences", "Engineering (Other)", "Data & Analytics", "Finance, Accounting & B.Com / Econ"],
+    "degree_levels": [
+      "Masters"
+    ],
+    "field_categories": [
+      "Public Policy & Law",
+      "Health & Biosciences",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ"
+    ],
     "award_min_usd": 38000,
     "award_max_usd": 65000,
     "award_display": "Full Tuition + Stipend + Airfare",
@@ -233,8 +351,18 @@
     "category": "Government",
     "name": "Australia Awards Scholarships",
     "provider": "Australian Dept. of Foreign Affairs and Trade",
-    "degree_levels": ["Bachelors", "Masters"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "Public Policy & Law", "Health & Biosciences", "Finance, Accounting & B.Com / Econ"],
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Public Policy & Law",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ"
+    ],
     "award_min_usd": 45000,
     "award_max_usd": 90000,
     "award_display": "Full Tuition + Living Allowance + OSHC + Travel",
@@ -252,8 +380,19 @@
     "category": "Merit",
     "name": "Australian Group-of-Eight International Merit",
     "provider": "Melbourne / Sydney / UNSW / Monash",
-    "degree_levels": ["Bachelors", "Masters", "MBA / PG"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "MBA & Management", "Finance, Accounting & B.Com / Econ", "Health & Biosciences"],
+    "degree_levels": [
+      "Bachelors",
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 6500,
     "award_max_usd": 20000,
     "award_display": "15% – 25% tuition fee reduction (up to ~A$20k+)",
@@ -271,8 +410,20 @@
     "category": "Government",
     "name": "Government of Ireland International Education Scholarship",
     "provider": "Higher Education Authority (HEA Ireland)",
-    "degree_levels": ["Masters", "MBA / PG", "Diploma / Other"],
-    "field_categories": ["Computer Science & AI", "Engineering (Other)", "Data & Analytics", "MBA & Management", "Finance, Accounting & B.Com / Econ", "Public Policy & Law", "Health & Biosciences"],
+    "degree_levels": [
+      "Masters",
+      "MBA / PG",
+      "Diploma / Other"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
     "award_min_usd": 25000,
     "award_max_usd": 38000,
     "award_display": "€10,000 stipend + full 1-yr tuition fee waiver",
@@ -290,8 +441,19 @@
     "category": "University",
     "name": "Trinity / UCD / Galway Global Excellence Awards",
     "provider": "Irish Research Universities",
-    "degree_levels": ["Bachelors", "Masters", "MBA / PG", "Diploma / Other"],
-    "field_categories": ["Computer Science & AI", "Data & Analytics", "MBA & Management", "Health & Biosciences", "Finance, Accounting & B.Com / Econ"],
+    "degree_levels": [
+      "Bachelors",
+      "Masters",
+      "MBA / PG",
+      "Diploma / Other"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Data & Analytics",
+      "MBA & Management",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ"
+    ],
     "award_min_usd": 2200,
     "award_max_usd": 11000,
     "award_display": "€2,000 – €10,000 tuition discount",
@@ -302,5 +464,563 @@
     "last_updated": "2026-01-15",
     "confidence_level": "Official",
     "methodology_note": "Typical partial tuition scholarships across Irish HEIs."
+  },
+  {
+    "id": "sch-nld-nl-scholarship",
+    "country_code": "NLD",
+    "category": "Government",
+    "name": "NL Scholarship (formerly Holland Scholarship)",
+    "provider": "Dutch Ministry of Education & Research Universities",
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 5400,
+    "award_max_usd": 5400,
+    "award_display": "€5,000 one-off in Year 1",
+    "eligibility": "Non-EEA first-time applicants to participating Dutch research/applied sciences universities.",
+    "deadline_note": "Typically Feb 1 or May 1 depending on institution.",
+    "source_name": "Study in NL — NL Scholarship",
+    "source_url": "https://www.studyinnl.org/finances/nl-scholarship",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "One-time €5,000 tuition/living offset during first academic year."
+  },
+  {
+    "id": "sch-nld-tudelft-excellence",
+    "country_code": "NLD",
+    "category": "University",
+    "name": "Justus & Louise van Effen / Amsterdam Excellence",
+    "provider": "TU Delft / UvA / TU/e / Leiden",
+    "degree_levels": [
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Public Policy & Law",
+      "Finance, Accounting & B.Com / Econ"
+    ],
+    "award_min_usd": 16000,
+    "award_max_usd": 38000,
+    "award_display": "Full Tuition Waiver + Partial Living Stipend",
+    "eligibility": "Top 10% cumulative GPA in prior Bachelor's degree from internationally recognized university.",
+    "deadline_note": "Early deadlines typically Dec 1 – Jan 15.",
+    "source_name": "TU Delft — Scholarships",
+    "source_url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Highly selective institutional excellence fellowships."
+  },
+  {
+    "id": "sch-fra-eiffel",
+    "country_code": "FRA",
+    "category": "Government",
+    "name": "France Excellence Eiffel Scholarship",
+    "provider": "French Ministry for Europe & Foreign Affairs / Campus France",
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 15000,
+    "award_max_usd": 30000,
+    "award_display": "€1,181/mo allowance + airfare & insurance",
+    "eligibility": "Top international students nominated directly by a French university (generally aged 27 or under for Master's).",
+    "deadline_note": "Internal university nomination deadlines Oct–Nov; national close Jan.",
+    "source_name": "Campus France — Eiffel Scholarship",
+    "source_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Covers monthly maintenance & travel; does not directly pay private school tuition."
+  },
+  {
+    "id": "sch-fra-charpak",
+    "country_code": "FRA",
+    "category": "Government",
+    "name": "Charpak Master's Scholarship (India–France)",
+    "provider": "Embassy of France in India / Campus France India",
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 11000,
+    "award_max_usd": 18000,
+    "award_display": "€860/mo stipend + student visa fee waiver",
+    "eligibility": "Indian citizens aged 30 or under holding an admission offer at a French institution.",
+    "deadline_note": "Annual deadline typically in March.",
+    "source_name": "Campus France India — Charpak",
+    "source_url": "https://www.inde.campusfrance.org/charpak-master-s-scholarship",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Monthly stipend plus social security/housing support guidance."
+  },
+  {
+    "id": "sch-sgp-singa",
+    "country_code": "SGP",
+    "category": "Government",
+    "name": "NUS / NTU Merit & ASEAN/Global Scholarships",
+    "provider": "Autonomous Singapore Universities & MOE",
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 8000,
+    "award_max_usd": 35000,
+    "award_display": "25%–100% Tuition Subsidy / Merit Award",
+    "eligibility": "Strong academic merit; note MOE Tuition Grant carries a 3-year Singapore employment bond where applicable.",
+    "deadline_note": "Aligns with Jan–Mar admission windows.",
+    "source_name": "MOE Singapore — Financial Assistance & Grants",
+    "source_url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Research/PhD pathways also access SINGA full funding; coursework Master's grants are competitive."
+  },
+  {
+    "id": "sch-sgp-smu-merit",
+    "country_code": "SGP",
+    "category": "University",
+    "name": "SMU / NUS Business & Computing Excellence",
+    "provider": "NUS / NTU / SMU",
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ"
+    ],
+    "award_min_usd": 7500,
+    "award_max_usd": 22000,
+    "award_display": "S$10,000 – S$30,000 tuition offset",
+    "eligibility": "High GMAT/GRE, leadership record, and strong prior quantitative GPA.",
+    "deadline_note": "Priority application rounds Nov–Feb.",
+    "source_name": "NUS Graduate School — Scholarships",
+    "source_url": "https://nusgs.nus.edu.sg/scholarships/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Typical partial merit award range for international Master's cohorts."
+  },
+  {
+    "id": "sch-nzl-manaaki",
+    "country_code": "NZL",
+    "category": "Government",
+    "name": "Manaaki New Zealand Scholarships",
+    "provider": "New Zealand Ministry of Foreign Affairs & Trade",
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 35000,
+    "award_max_usd": 65000,
+    "award_display": "Full Tuition + Living Allowance + Travel",
+    "eligibility": "Citizens of eligible developing/Indo-Pacific partner nations with development-sector alignment.",
+    "deadline_note": "Annual window usually February–March.",
+    "source_name": "New Zealand Scholarships — Official Portal",
+    "source_url": "https://www.nzscholarships.govt.nz/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Verify eligible country list on nzscholarships.govt.nz."
+  },
+  {
+    "id": "sch-nzl-intl-excellence",
+    "country_code": "NZL",
+    "category": "University",
+    "name": "NZ University International Student Excellence",
+    "provider": "Auckland / Otago / Canterbury / VUW",
+    "degree_levels": [
+      "Bachelors",
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 6000,
+    "award_max_usd": 12000,
+    "award_display": "NZ$10,000 – NZ$20,000 tuition award",
+    "eligibility": "Strong academic standing in prior qualification; new international students.",
+    "deadline_note": "Semester 1 (Oct–Nov) / Semester 2 (Apr–May).",
+    "source_name": "Study with New Zealand — Scholarships",
+    "source_url": "https://www.studywithnewzealand.govt.nz/en/how-to-apply/scholarships",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Representative partial fee-waiver band across NZ universities."
+  },
+  {
+    "id": "sch-che-swiss-gov",
+    "country_code": "CHE",
+    "category": "Government",
+    "name": "Swiss Government Excellence Scholarships (ESKAS)",
+    "provider": "Federal Commission for Scholarships for Foreign Students",
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 24000,
+    "award_max_usd": 36000,
+    "award_display": "CHF 1,920/mo + tuition waiver & insurance",
+    "eligibility": "Primarily research/PhD and select Master's arts fellowships; strong academic host endorsement required.",
+    "deadline_note": "Calls open Aug–Dec via Swiss Embassy in home country.",
+    "source_name": "SERI Switzerland — Excellence Scholarships",
+    "source_url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Check home-country call sheet carefully; coursework Master's slots are limited."
+  },
+  {
+    "id": "sch-che-eth-esop",
+    "country_code": "CHE",
+    "category": "University",
+    "name": "ETH Zurich Excellence Scholarship & Opportunity (ESOP)",
+    "provider": "ETH Zurich Foundation",
+    "degree_levels": [
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 25000,
+    "award_max_usd": 30000,
+    "award_display": "CHF 12,000/semester + full tuition waiver",
+    "eligibility": "Top 10% of graduating undergraduate class applying to an ETH Master's program.",
+    "deadline_note": "Aligns with early ETH Master's round (mid-December).",
+    "source_name": "ETH Zurich — Excellence Scholarship",
+    "source_url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Covers full study living allowance plus waiver of tuition fees."
+  },
+  {
+    "id": "sch-swe-si",
+    "country_code": "SWE",
+    "category": "Government",
+    "name": "Swedish Institute (SI) Scholarships for Global Professionals",
+    "provider": "Swedish Institute (SI)",
+    "degree_levels": [
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Public Policy & Law",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ"
+    ],
+    "award_min_usd": 35000,
+    "award_max_usd": 55000,
+    "award_display": "Full Tuition + SEK 12,000/mo + travel grant",
+    "eligibility": "Citizens of eligible partner countries with demonstrated leadership & 3,000+ hours work experience.",
+    "deadline_note": "Application portal typically opens February each year.",
+    "source_name": "Swedish Institute — SI Scholarships",
+    "source_url": "https://si.se/en/apply/scholarships/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Verify current eligible country list on si.se before applying."
+  },
+  {
+    "id": "sch-swe-uni-waiver",
+    "country_code": "SWE",
+    "category": "University",
+    "name": "KTH / Chalmers / Lund Tuition Fee Scholarships",
+    "provider": "Swedish Technical & Research Universities",
+    "degree_levels": [
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 8000,
+    "award_max_usd": 32000,
+    "award_display": "50% – 100% Tuition Fee Waiver",
+    "eligibility": "Fee-paying non-EU/EEA Master's applicants ranking the university as top priority on UniversityAdmissions.se.",
+    "deadline_note": "Typically Dec–Feb right after program application.",
+    "source_name": "Study in Sweden — University Scholarships",
+    "source_url": "https://studyinsweden.se/scholarships/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Waives tuition only; living expenses require separate funding/blocked proof."
+  },
+  {
+    "id": "sch-ita-maeci",
+    "country_code": "ITA",
+    "category": "Government",
+    "name": "Italian Government (MAECI) Study Grants",
+    "provider": "Ministry of Foreign Affairs & International Cooperation",
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 9800,
+    "award_max_usd": 12000,
+    "award_display": "€1,000/mo (9 mo) + tuition exemption + health",
+    "eligibility": "International students from eligible countries under age 28 (Master's) with B2 English/Italian.",
+    "deadline_note": "Annual call typically opens April–May on Study in Italy portal.",
+    "source_name": "Study in Italy — MAECI Grants",
+    "source_url": "https://studyinitaly.esteri.it/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Renewable 9-month grant plus public university tuition exemption."
+  },
+  {
+    "id": "sch-ita-dsu",
+    "country_code": "ITA",
+    "category": "Need-Based",
+    "name": "Regional DSU / EDISU / ER.GO Need-Based Aid",
+    "provider": "Italian Regional Right-to-Study Agencies",
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 5500,
+    "award_max_usd": 9000,
+    "award_display": "Up to €7,000+/yr + tuition waiver + canteen",
+    "eligibility": "Assessed via family income/asset documentation (ISEE Parificato) regardless of nationality.",
+    "deadline_note": "Regional windows generally July–September.",
+    "source_name": "Politecnico di Milano — DSU Scholarship",
+    "source_url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Major reason Italy offers very low net cost for eligible low/middle-income students."
+  },
+  {
+    "id": "sch-jpn-mext",
+    "country_code": "JPN",
+    "category": "Government",
+    "name": "MEXT Scholarship (Japanese Government)",
+    "provider": "Ministry of Education, Culture, Sports, Science & Technology",
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Health & Biosciences",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law"
+    ],
+    "award_min_usd": 18000,
+    "award_max_usd": 36000,
+    "award_display": "Full Tuition + ~¥144,000/mo stipend + flights",
+    "eligibility": "Applied via Embassy recommendation (Apr–May) or University recommendation (autumn).",
+    "deadline_note": "Embassy track typically closes April–May for next year.",
+    "source_name": "Study in Japan — MEXT Scholarships",
+    "source_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "One of the most comprehensive fully funded awards globally."
+  },
+  {
+    "id": "sch-jpn-jasso",
+    "country_code": "JPN",
+    "category": "Government",
+    "name": "JASSO Honors Scholarship for Privately Financed Students",
+    "provider": "Japan Student Services Organization (JASSO)",
+    "degree_levels": [
+      "Bachelors",
+      "Masters",
+      "Diploma / Other"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "Finance, Accounting & B.Com / Econ",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 3800,
+    "award_max_usd": 4200,
+    "award_display": "¥48,000/month (up to 12 months)",
+    "eligibility": "Self-financed international students demonstrating academic excellence and financial need.",
+    "deadline_note": "University-nominated post-admission or pre-arrival.",
+    "source_name": "JASSO — Honors Scholarship",
+    "source_url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/index.html",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Stipend supplement to assist with Tokyo/Kyoto living expenses."
+  },
+  {
+    "id": "sch-kor-gks",
+    "country_code": "KOR",
+    "category": "Government",
+    "name": "Global Korea Scholarship (GKS / KGSP)",
+    "provider": "National Institute for International Education (NIIED)",
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics",
+      "MBA & Management",
+      "Finance, Accounting & B.Com / Econ",
+      "Public Policy & Law",
+      "Health & Biosciences"
+    ],
+    "award_min_usd": 20000,
+    "award_max_usd": 40000,
+    "award_display": "Full Tuition + 1-yr Korean Language + Stipend + Flights",
+    "eligibility": "Strong academic standing (typically 80%+ equivalent) from eligible partner nations.",
+    "deadline_note": "Graduate track opens Feb–Mar; Undergraduate Sep–Oct.",
+    "source_name": "Study in Korea — Global Korea Scholarship",
+    "source_url": "https://www.studyinkorea.go.kr/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Government",
+    "methodology_note": "Includes 1 year mandatory language program prior to degree courses."
+  },
+  {
+    "id": "sch-kor-kaist",
+    "country_code": "KOR",
+    "category": "University",
+    "name": "KAIST International Student Full Scholarship",
+    "provider": "KAIST",
+    "degree_levels": [
+      "Bachelors",
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "Data & Analytics"
+    ],
+    "award_min_usd": 12000,
+    "award_max_usd": 22000,
+    "award_display": "Full Tuition Waiver + Monthly Living Stipend",
+    "eligibility": "Automatically evaluated alongside admission for top international STEM applicants.",
+    "deadline_note": "Spring & Fall graduate admission rounds.",
+    "source_name": "KAIST — Scholarships",
+    "source_url": "https://admission.kaist.ac.kr/intl-graduate/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Maintain minimum GPA threshold each semester for renewal."
+  },
+  {
+    "id": "sch-are-mbzuai",
+    "country_code": "ARE",
+    "category": "University",
+    "name": "MBZUAI Full Merit Scholarship",
+    "provider": "Mohamed bin Zayed University of Artificial Intelligence",
+    "degree_levels": [
+      "Masters"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Data & Analytics"
+    ],
+    "award_min_usd": 45000,
+    "award_max_usd": 75000,
+    "award_display": "100% Tuition + Monthly Stipend + Housing + Health",
+    "eligibility": "Admitted full-time graduate students demonstrating exceptional AI/math foundations.",
+    "deadline_note": "Priority deadline typically mid-January.",
+    "source_name": "MBZUAI — Scholarship Coverage",
+    "source_url": "https://mbzuai.ac.ae/study/admissions/",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Covers tuition, accommodation, health insurance, and monthly allowance."
+  },
+  {
+    "id": "sch-are-ku-grad",
+    "country_code": "ARE",
+    "category": "Merit",
+    "name": "Khalifa University & AUS Graduate Fellowships",
+    "provider": "Khalifa University / American University of Sharjah",
+    "degree_levels": [
+      "Masters",
+      "MBA / PG"
+    ],
+    "field_categories": [
+      "Computer Science & AI",
+      "Engineering (Other)",
+      "MBA & Management"
+    ],
+    "award_min_usd": 10000,
+    "award_max_usd": 38000,
+    "award_display": "25% – 100% Tuition Waiver / Assistantship",
+    "eligibility": "High GPA, strong research/assistantship alignment, and competitive admission profile.",
+    "deadline_note": "Fall intake deadlines typically Mar–May.",
+    "source_name": "Khalifa University — Graduate Funding",
+    "source_url": "https://www.ku.ac.ae/admissions/graduate-admissions",
+    "last_updated": "2026-01-15",
+    "confidence_level": "Official",
+    "methodology_note": "Tiered funding packages depend on full-time TA/RA duties."
   }
 ]

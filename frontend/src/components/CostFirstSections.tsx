@@ -36,16 +36,16 @@ export function StepHeader({
   subtitle: string;
 }) {
   return (
-    <div className="mb-4">
-      <div className="flex items-center gap-2">
-        <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#1B4332] text-[11px] font-semibold text-white tabular-nums">
+    <div className="mb-5">
+      <div className="flex items-center gap-2.5">
+        <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#28614A] to-[#173B2D] text-[11px] font-bold text-[#FDF8EE] shadow-sm border border-[#B88B3A]/40 tabular-nums">
           {step}
         </span>
-        <h2 className="font-serif text-xl font-medium tracking-tight text-slate-900">
+        <h2 className="font-serif text-xl font-semibold tracking-tight text-[#231811]">
           {title}
         </h2>
       </div>
-      <p className="mt-1 pl-8 text-xs text-slate-500">{subtitle}</p>
+      <p className="mt-1 pl-9 text-xs text-[#5E4B3B]">{subtitle}</p>
     </div>
   );
 }
@@ -79,7 +79,7 @@ export function StayModeSection({
         subtitle={`Adjust rent, deposit, and utility/commute assumptions in ${analysis.program.city}.`}
       />
 
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
         {analysis.stay_mode_options.map((opt) => {
           const active = opt.key === stayMode;
           const Icon = iconFor(opt.key);
@@ -90,49 +90,47 @@ export function StayModeSection({
               onClick={() => onChangeStayMode(opt.key)}
               className={`flex flex-col justify-between rounded-2xl border p-4 text-left tc-transition ${
                 active
-                  ? "border-[#1B4332] bg-[#ECF5F1]/75 shadow-sm"
-                  : "border-slate-900/10 bg-white/80 hover:border-slate-900/25"
+                  ? "border-[#1E4D3B] bg-[#E7F2EC]/80 shadow-sm"
+                  : "border-[#705236]/16 bg-[#FFFCF5]/80 hover:border-[#1E4D3B]/45 hover:bg-white"
               }`}
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <Icon
                     className={`h-4 w-4 shrink-0 ${
-                      active ? "text-[#1B4332]" : "text-slate-400"
+                      active ? "text-[#1E4D3B]" : "text-[#8C5E35]"
                     }`}
                   />
                   {active && (
-                    <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#1B4332] text-white">
+                    <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-[#1E4D3B] text-white">
                       <Check className="h-3 w-3" />
                     </span>
                   )}
                 </div>
-                <p className="mt-2.5 text-xs font-semibold text-slate-900">
-                  {opt.label}
-                </p>
-                <p className="mt-1 text-lg font-semibold text-slate-900 tabular-nums">
+                <p className="mt-2.5 text-xs font-semibold text-[#231811]">{opt.label}</p>
+                <p className="mt-1 text-lg font-bold text-[#231811] tabular-nums">
                   {formatLocal(opt.monthly_total_local, sym)}
-                  <span className="text-[11px] font-normal text-slate-500"> /mo</span>
+                  <span className="text-[11px] font-normal text-[#7D6B5A]"> /mo</span>
                 </p>
-                <p className="text-[11px] text-slate-500 tabular-nums">
+                <p className="text-[11px] font-medium text-[#1E4D3B] tabular-nums">
                   ≈ {formatHomeCurrency(opt.monthly_total_local * rate, homeCode, homeSym)}/mo
                 </p>
               </div>
 
-              <div className="mt-3 space-y-1 border-t border-slate-900/8 pt-2.5 text-[10px] text-slate-600">
+              <div className="mt-3 space-y-1 border-t border-[#705236]/15 pt-2.5 text-[10px] text-[#5E4B3B]">
                 <div className="flex justify-between tabular-nums">
                   <span>Deposit (Yr 1)</span>
-                  <span className="font-medium text-slate-800">
+                  <span className="font-semibold text-[#231811]">
                     {formatLocal(opt.deposit_local, sym)}
                   </span>
                 </div>
                 <div className="flex justify-between tabular-nums">
                   <span>Utilities &amp; transit</span>
-                  <span className="font-medium text-slate-800">
+                  <span className="font-semibold text-[#231811]">
                     {formatLocal(opt.monthly_utilities_commute_local, sym)}/mo
                   </span>
                 </div>
-                <p className="pt-1 leading-snug text-slate-500">{opt.assumptions_note}</p>
+                <p className="pt-1 leading-snug text-[#7D6B5A]">{opt.assumptions_note}</p>
               </div>
             </button>
           );
@@ -170,13 +168,13 @@ export function OriginCurrencySection({
 
       <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:items-end">
         <div className="md:col-span-5">
-          <label className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+          <label className="block text-[10px] font-semibold uppercase tracking-wider text-[#8C5E35]">
             Home Country &amp; Currency
           </label>
           <select
             value={originCode}
             onChange={(e) => onChangeOrigin(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-slate-900/12 bg-white px-3 py-2.5 text-xs font-medium text-slate-900 outline-none focus:border-[#1B4332]"
+            className="mt-1.5 w-full rounded-xl border border-[#705236]/22 bg-[#FFFCF5] px-3 py-2.5 text-xs font-medium text-[#231811] outline-none focus:border-[#1E4D3B]"
           >
             {origins.map((o) => (
               <option key={o.code} value={o.code}>
@@ -187,10 +185,10 @@ export function OriginCurrencySection({
         </div>
 
         <div className="md:col-span-4">
-          <label className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+          <label className="block text-[10px] font-semibold uppercase tracking-wider text-[#8C5E35]">
             FX Depreciation Scenario
           </label>
-          <div className="mt-1.5 grid grid-cols-3 gap-1 rounded-xl border border-slate-900/12 bg-slate-100/75 p-1">
+          <div className="mt-1.5 grid grid-cols-3 gap-1 rounded-xl border border-[#705236]/18 bg-[#EFE7D8]/75 p-1">
             {(
               [
                 ["base", "Base FX"],
@@ -202,10 +200,10 @@ export function OriginCurrencySection({
                 key={key}
                 type="button"
                 onClick={() => onChangeFxScenario(key)}
-                className={`rounded-lg py-1.5 text-[11px] font-medium tc-transition ${
+                className={`rounded-lg py-1.5 text-[11px] font-semibold tc-transition ${
                   fxScenario === key
-                    ? "bg-[#0F4C5C] text-white"
-                    : "text-slate-600 hover:bg-white/80 hover:text-slate-900"
+                    ? "bg-[#1E4D3B] text-[#FDF8EE] shadow-sm"
+                    : "text-[#5E4B3B] hover:bg-[#FFFCF5]/80 hover:text-[#231811]"
                 }`}
               >
                 {label}
@@ -214,11 +212,11 @@ export function OriginCurrencySection({
           </div>
         </div>
 
-        <div className="rounded-xl border border-slate-900/10 bg-[#F5F6F3] px-3.5 py-2.5 md:col-span-3">
-          <p className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+        <div className="rounded-xl border border-[#1E4D3B]/22 bg-[#E7F2EC]/75 px-3.5 py-2.5 md:col-span-3">
+          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#1E4D3B]">
             Active Cross-Rate
           </p>
-          <p className="mt-0.5 text-sm font-semibold text-slate-900 tabular-nums">
+          <p className="mt-0.5 text-sm font-bold text-[#231811] tabular-nums">
             1 {country.currency_code} = {origin.currency_symbol}
             {analysis.home_per_local_active.toFixed(
               analysis.home_per_local_active > 100 ? 0 : 2
@@ -228,7 +226,7 @@ export function OriginCurrencySection({
         </div>
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-2 text-[11px] text-slate-500">
+      <div className="mt-3 flex flex-wrap items-center gap-2 text-[11px] text-[#5E4B3B]">
         <ProvenanceBadge
           sourceName={origin.source_name}
           sourceUrl={origin.source_url}
@@ -258,21 +256,21 @@ export function YearByYearCostSection({ analysis }: { analysis: AnalyzeResponse 
         subtitle={`${program.duration_months}-month schedule broken into individual academic years (${country.currency_code} & ${hCode}).`}
       />
 
-      <div className="overflow-x-auto rounded-xl border border-slate-900/10 bg-white/90">
+      <div className="overflow-x-auto rounded-2xl border border-[#705236]/18 bg-[#FFFCF5]/90">
         <table className="w-full min-w-[780px] border-collapse text-left text-xs">
           <thead>
-            <tr className="border-b border-slate-900/10 bg-[#F5F6F3] text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+            <tr className="border-b border-[#705236]/18 bg-[#EFE7D8]/75 text-[10px] font-semibold uppercase tracking-wider text-[#5E4B3B]">
               <th className="py-3 pl-4 pr-2">Cost Category</th>
               {yearly_breakdown.map((y) => (
                 <th key={y.year} className="py-3 px-2 text-right tabular-nums">
                   Year {y.year}
-                  <span className="ml-1 font-normal text-slate-400">({y.months}m)</span>
+                  <span className="ml-1 font-normal text-[#7D6B5A]">({y.months}m)</span>
                 </th>
               ))}
               <th className="py-3 pl-2 pr-4 text-right">Total ({country.currency_code})</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-slate-900/5 tabular-nums">
+          <tbody className="divide-y divide-[#705236]/10 tabular-nums">
             {[
               {
                 label: "Tuition Fees",
@@ -347,10 +345,10 @@ export function YearByYearCostSection({ analysis }: { analysis: AnalyzeResponse 
             ].map((row) => {
               const rowTotal = yearly_breakdown.reduce((acc, y) => acc + row.getter(y), 0);
               return (
-                <tr key={row.label} className="hover:bg-[#F5F6F3]/60">
+                <tr key={row.label} className="hover:bg-[#F5EFE4]/60">
                   <td className="py-2.5 pl-4 pr-2">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="font-medium text-slate-800">{row.label}</span>
+                      <span className="font-medium text-[#231811]">{row.label}</span>
                       <ProvenanceBadge
                         sourceName={row.source.name}
                         sourceUrl={row.source.url}
@@ -361,11 +359,11 @@ export function YearByYearCostSection({ analysis }: { analysis: AnalyzeResponse 
                     </div>
                   </td>
                   {yearly_breakdown.map((y) => (
-                    <td key={y.year} className="py-2.5 px-2 text-right text-slate-700">
+                    <td key={y.year} className="py-2.5 px-2 text-right text-[#493829]">
                       {row.getter(y) > 0 ? formatLocal(row.getter(y), sym) : "—"}
                     </td>
                   ))}
-                  <td className="py-2.5 pl-2 pr-4 text-right font-semibold text-slate-900">
+                  <td className="py-2.5 pl-2 pr-4 text-right font-semibold text-[#231811]">
                     {formatLocal(rowTotal, sym)}
                   </td>
                 </tr>
@@ -373,23 +371,23 @@ export function YearByYearCostSection({ analysis }: { analysis: AnalyzeResponse 
             })}
           </tbody>
           <tfoot>
-            <tr className="border-t-2 border-slate-900/15 bg-[#ECF5F1]/65 font-semibold text-slate-900 tabular-nums">
+            <tr className="border-t-2 border-[#705236]/22 bg-[#E7F2EC]/70 font-semibold text-[#231811] tabular-nums">
               <td className="py-3 pl-4 pr-2">Year Total ({hCode})</td>
               {yearly_breakdown.map((y) => (
                 <td key={y.year} className="py-3 px-2 text-right">
-                  <div className="text-slate-900">
+                  <div className="text-[#231811]">
                     {formatHomeCurrency(y.year_total_home, hCode, hSym)}
                   </div>
-                  <div className="text-[10px] font-normal text-slate-500">
+                  <div className="text-[10px] font-normal text-[#5E4B3B]">
                     {formatLocal(y.year_total_local, sym)}
                   </div>
                 </td>
               ))}
               <td className="py-3 pl-2 pr-4 text-right">
-                <div className="text-sm font-bold text-[#1B4332]">
+                <div className="text-sm font-bold text-[#1E4D3B]">
                   {formatHomeCurrency(analysis.total_cost_home_active, hCode, hSym)}
                 </div>
-                <div className="text-[10px] font-normal text-slate-600">
+                <div className="text-[10px] font-normal text-[#5E4B3B]">
                   {formatLocal(true_cost.total_local, sym)}
                 </div>
               </td>
@@ -399,22 +397,21 @@ export function YearByYearCostSection({ analysis }: { analysis: AnalyzeResponse 
       </div>
 
       {/* Grand Total Highlight Banner */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#1B4332]/20 bg-[#ECF5F1]/60 px-5 py-4">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#1E4D3B]/30 bg-gradient-to-r from-[#1E4D3B] via-[#245743] to-[#3B4C38] px-6 py-4 text-[#FDF8EE]">
         <div>
-          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#1B4332]">
+          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#E8C87A]">
             Grand Total Program Cost ({program.duration_months} Months)
           </p>
-          <p className="mt-0.5 text-xs text-slate-600">
-            Includes housing deposit ({formatLocal(yearly_breakdown[0]?.housing_deposit_local || 0, sym)}),
-            typically refundable at lease end.
+          <p className="mt-0.5 text-xs text-[#E8E2D4]">
+            Includes housing deposit ({formatLocal(yearly_breakdown[0]?.housing_deposit_local || 0, sym)}), typically refundable at lease end.
           </p>
         </div>
         <div className="text-right tabular-nums">
-          <p className="text-2xl font-semibold text-[#1B4332]">
+          <p className="font-serif text-2xl font-bold text-white sm:text-3xl">
             {formatHomeFull(analysis.total_cost_home_active, hCode, hSym)}{" "}
-            <span className="text-xs font-medium text-slate-600">{hCode}</span>
+            <span className="font-sans text-xs font-medium text-[#E8C87A]">{hCode}</span>
           </p>
-          <p className="text-xs text-slate-600">
+          <p className="text-xs text-[#E8E2D4]">
             {formatLocal(true_cost.total_local, sym)} {country.currency_code}
             {analysis.origin.currency_code !== "INR" && (
               <span> · ≈ {formatHomeCurrency(true_cost.total_inr_active, "INR", "₹")}</span>
@@ -453,16 +450,16 @@ export function ScholarshipsSection({
       />
 
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap gap-1 rounded-xl border border-slate-900/10 bg-slate-100/75 p-1">
+        <div className="flex flex-wrap gap-1 rounded-full border border-[#705236]/18 bg-[#EFE7D8]/75 p-1">
           {categories.map((cat) => (
             <button
               key={cat}
               type="button"
               onClick={() => setCategoryFilter(cat)}
-              className={`rounded-lg px-2.5 py-1 text-[11px] font-medium tc-transition ${
+              className={`rounded-full px-3 py-1 text-[11px] font-medium tc-transition ${
                 categoryFilter === cat
-                  ? "bg-[#1B4332] text-white"
-                  : "text-slate-600 hover:bg-white/80 hover:text-slate-900"
+                  ? "bg-[#1E4D3B] text-[#FDF8EE] shadow-sm"
+                  : "text-[#5E4B3B] hover:bg-[#FFFCF5] hover:text-[#231811]"
               }`}
             >
               {cat}
@@ -470,8 +467,8 @@ export function ScholarshipsSection({
           ))}
         </div>
 
-        <div className="flex items-center gap-2 rounded-xl border border-slate-900/12 bg-white px-3 py-1.5 text-xs">
-          <span className="text-slate-500">Expected grant ({country.currency_symbol}):</span>
+        <div className="flex items-center gap-2 rounded-full border border-[#705236]/22 bg-[#FFFCF5] px-4 py-1.5 text-xs">
+          <span className="text-[#5E4B3B]">Expected grant ({country.currency_symbol}):</span>
           <input
             type="number"
             min={0}
@@ -482,25 +479,25 @@ export function ScholarshipsSection({
               const v = Number(e.target.value);
               if (!Number.isNaN(v) && v >= 0) onChangeScholarshipOffset(v);
             }}
-            className="w-24 bg-transparent text-right font-semibold text-slate-900 tabular-nums outline-none"
+            className="w-24 bg-transparent text-right font-semibold text-[#231811] tabular-nums outline-none"
           />
         </div>
       </div>
 
-      <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
+      <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
         {visible.length === 0 ? (
-          <p className="col-span-full rounded-xl border border-slate-900/10 bg-white/70 p-4 text-xs text-slate-500">
+          <p className="col-span-full rounded-xl border border-[#705236]/15 bg-[#FFFCF5]/70 p-4 text-xs text-[#5E4B3B]">
             No seeded scholarships under &ldquo;{categoryFilter}&rdquo; for {country.name}. Switch to All to inspect other awards.
           </p>
         ) : (
           visible.map((s: ScholarshipRecord) => (
             <article
               key={s.id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-900/10 bg-white/85 p-4"
+              className="ledger-card brand-card-hover flex flex-col justify-between p-5"
             >
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-md bg-[#EDF3F5] px-2 py-0.5 text-[10px] font-semibold text-[#0F4C5C]">
+                  <span className="rounded-full border border-[#8C5E35]/28 bg-[#EFE7D8] px-2.5 py-0.5 text-[10px] font-semibold text-[#5E4B3B]">
                     {s.category}
                   </span>
                   <ProvenanceBadge
@@ -512,28 +509,28 @@ export function ScholarshipsSection({
                     compact
                   />
                 </div>
-                <h3 className="mt-2 text-sm font-semibold text-slate-900">{s.name}</h3>
-                <p className="text-[11px] text-slate-500">{s.provider}</p>
-                <p className="mt-2 inline-block rounded-lg bg-[#ECF5F1] px-2.5 py-1 text-xs font-semibold text-[#1B4332]">
+                <h3 className="mt-2.5 text-sm font-bold text-[#231811]">{s.name}</h3>
+                <p className="text-[11px] text-[#7D6B5A]">{s.provider}</p>
+                <p className="mt-2.5 inline-block rounded-lg border border-[#1E4D3B]/25 bg-[#E7F2EC] px-2.5 py-1 text-xs font-semibold text-[#1E4D3B]">
                   {s.award_display}
                 </p>
-                <p className="mt-2 text-xs leading-relaxed text-slate-600">{s.eligibility}</p>
-                <p className="mt-1.5 text-[11px] text-slate-500">
-                  <strong className="text-slate-700">Window:</strong> {s.deadline_note}
+                <p className="mt-2.5 text-xs leading-relaxed text-[#5E4B3B]">{s.eligibility}</p>
+                <p className="mt-1.5 text-[11px] text-[#7D6B5A]">
+                  <strong className="text-[#231811]">Window:</strong> {s.deadline_note}
                 </p>
               </div>
 
-              <div className="mt-3 flex items-center justify-between border-t border-slate-900/8 pt-2.5">
-                <span className="text-[10px] text-slate-400 tabular-nums">
+              <div className="mt-4 flex items-center justify-between border-t border-[#705236]/15 pt-3">
+                <span className="text-[10px] text-[#7D6B5A] tabular-nums">
                   Updated {s.last_updated}
                 </span>
                 <a
                   href={s.source_url}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-medium text-[#1B4332] hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#1E4D3B] hover:underline"
                 >
-                  <span>Official application page</span>
+                  <span>Official link</span>
                   <ExternalLink className="h-3 w-3" />
                 </a>
               </div>
@@ -542,14 +539,13 @@ export function ScholarshipsSection({
         )}
       </div>
 
-      {/* Funding Gap Readout */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-900/10 bg-[#F5F6F3] px-4 py-3 text-xs tabular-nums">
-        <span className="text-slate-600">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#705236]/18 bg-[#EFE7D8]/60 px-4 py-3 text-xs tabular-nums">
+        <span className="text-[#5E4B3B]">
           Net Funding Gap after expected scholarship grant:
         </span>
-        <span className="font-semibold text-slate-900">
+        <span className="font-bold text-[#231811]">
           {formatHomeCurrency(analysis.funding_gap_home, origin.currency_code, origin.currency_symbol)}{" "}
-          <span className="font-normal text-slate-500">
+          <span className="font-normal text-[#5E4B3B]">
             ({formatLocal(analysis.funding_gap_local, country.currency_symbol)})
           </span>
         </span>
@@ -581,27 +577,36 @@ export function SimilarProgramsSection({
         {similar_programs.map((item: SimilarProgramCard) => (
           <div
             key={item.id}
-            className="flex flex-col justify-between rounded-2xl border border-slate-900/10 bg-white/85 p-4"
+            className="ledger-card brand-card-hover flex flex-col justify-between p-4"
           >
             <div>
+              {item.campus_image_path && (
+                <div className="mb-3 h-32 w-full overflow-hidden rounded-xl border border-[#705236]/20">
+                  <img
+                    src={item.campus_image_path}
+                    alt={item.university_name}
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+              )}
               <div className="flex items-center justify-between gap-2 text-[10px]">
-                <span className="rounded bg-slate-100 px-2 py-0.5 font-medium text-slate-600">
+                <span className="rounded-full border border-[#8C5E35]/25 bg-[#EFE7D8] px-2 py-0.5 font-medium text-[#5E4B3B]">
                   {item.match_reason}
                 </span>
-                <span className="tabular-nums text-slate-500">{item.duration_months}m</span>
+                <span className="tabular-nums text-[#7D6B5A]">{item.duration_months}m</span>
               </div>
-              <h3 className="mt-2 text-sm font-semibold text-slate-900">
+              <h3 className="mt-2 font-serif text-base font-semibold text-[#231811]">
                 {item.university_name}
               </h3>
-              <p className="mt-0.5 text-xs text-slate-600">{item.course_name}</p>
-              <p className="mt-2.5 text-lg font-semibold text-slate-900 tabular-nums">
+              <p className="mt-0.5 text-xs text-[#5E4B3B]">{item.course_name}</p>
+              <p className="mt-2.5 text-lg font-bold brand-text tabular-nums">
                 {formatHomeCurrency(
                   item.estimated_total_home,
                   origin.currency_code,
                   origin.currency_symbol
                 )}
               </p>
-              <p className="text-[11px] text-slate-500 tabular-nums">
+              <p className="text-[11px] text-[#7D6B5A] tabular-nums">
                 {formatLocalCompact(item.estimated_total_local, country.currency_symbol)} total ·{" "}
                 {item.degree_level}
               </p>
@@ -610,7 +615,7 @@ export function SimilarProgramsSection({
             <button
               type="button"
               onClick={() => onLoadProgram(item.id)}
-              className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-[#1B4332]/25 bg-[#ECF5F1]/60 px-3 py-2 text-xs font-medium text-[#1B4332] tc-transition hover:bg-[#1B4332] hover:text-white"
+              className="brand-btn mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-3 py-2 text-xs font-semibold"
             >
               <span>Load into planner</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
@@ -645,21 +650,21 @@ export function VedHandoffSection({
   ];
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-[#0F4C5C]/20 bg-gradient-to-br from-[#EDF3F5]/90 via-white/85 to-[#ECF5F1]/80 p-6 backdrop-blur-md">
-      <div className="flex flex-wrap items-start justify-between gap-4">
+    <section className="relative overflow-hidden rounded-3xl border border-[#8C5E35]/28 bg-gradient-to-br from-[#EFE7D8] via-[#FFFCF5] to-[#E7F2EC] p-7 shadow-sm">
+      <div className="relative flex flex-wrap items-start justify-between gap-4">
         <div className="max-w-2xl">
-          <div className="flex items-center gap-2 text-[#0F4C5C]">
-            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#0F4C5C] text-[11px] font-semibold text-white">
+          <div className="flex items-center gap-2 text-[#1E4D3B]">
+            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#1E4D3B] text-[11px] font-bold text-[#FDF8EE]">
               9
             </span>
             <span className="text-[11px] font-semibold uppercase tracking-wider">
               Talk to Ved · EN / हिन्दी / ਪੰਜਾਬੀ
             </span>
           </div>
-          <h2 className="mt-2 font-serif text-2xl font-medium text-slate-900">
-            Need help weighing these numbers?
+          <h2 className="mt-2.5 font-serif text-2xl font-semibold tracking-tight text-[#231811] sm:text-3xl">
+            Need help weighing <span className="brand-text">these numbers?</span>
           </h2>
-          <p className="mt-1 text-xs leading-relaxed text-slate-600">
+          <p className="mt-1.5 text-xs leading-relaxed text-[#5E4B3B]">
             Open Ved with your active country ({analysis.country.name}), stay mode ({stayLabel}),
             scholarship offset, and {wantsLoan ? "active loan terms" : "self-funded choice"} already loaded.
           </p>
@@ -668,20 +673,20 @@ export function VedHandoffSection({
         <button
           type="button"
           onClick={() => onAskVed(prompts[0])}
-          className="inline-flex items-center gap-2 rounded-xl bg-[#0F4C5C] px-4 py-2.5 text-xs font-medium text-white tc-transition hover:bg-[#0B3B48]"
+          className="brand-btn inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-semibold"
         >
           <MessageSquareText className="h-4 w-4" />
           <span>Talk to Ved</span>
         </button>
       </div>
 
-      <div className="mt-4 grid grid-cols-1 gap-2.5 md:grid-cols-3">
+      <div className="relative mt-5 grid grid-cols-1 gap-2.5 md:grid-cols-3">
         {prompts.map((p) => (
           <button
             key={p}
             type="button"
             onClick={() => onAskVed(p)}
-            className="rounded-xl border border-slate-900/10 bg-white/90 px-3.5 py-2.5 text-left text-xs text-slate-700 tc-transition hover:border-[#0F4C5C]/40 hover:text-[#0F4C5C]"
+            className="rounded-2xl border border-[#705236]/20 bg-[#FFFCF5]/90 px-4 py-3 text-left text-xs text-[#493829] tc-transition hover:border-[#1E4D3B]/55 hover:bg-[#E7F2EC]/70 hover:text-[#1E4D3B]"
           >
             {p}
           </button>

@@ -42,7 +42,7 @@ function renderRichText(text: string) {
         {parts.map((part, i) => {
           if (part.startsWith("**") && part.endsWith("**")) {
             return (
-              <strong key={i} className="font-semibold text-slate-900">
+              <strong key={i} className="font-semibold text-[#231811]">
                 {part.slice(2, -2)}
               </strong>
             );
@@ -74,7 +74,7 @@ export function VedDrawer({
     {
       id: "welcome",
       role: "assistant",
-      text: "Hello — I am **Ved**, TrueCost's grounded assistant. Switch languages above (**English, Hindi, or Punjabi**) and ask anything about your active budget, repayment mechanics, or country trade-offs.",
+      text: "Hello — I am **Ved**, TrueCost's grounded assistant powered by Gemini + cited RAG data. Switch languages above (**English, Hindi, or Punjabi**) and ask anything about your budget, scholarships, or loan risk.",
       language: "en",
       mode: "deterministic_rag",
       disclaimer:
@@ -84,7 +84,6 @@ export function VedDrawer({
 
   const endRef = useRef<HTMLDivElement>(null);
 
-  // 3 grounded starter prompts tailored to the selected degree level
   const starterPrompts = useMemo(() => {
     if (activeDegreeLevel === "MBA / PG") {
       return [
@@ -169,28 +168,31 @@ export function VedDrawer({
   };
 
   return (
-    <div className="fixed inset-y-0 right-0 z-50 flex w-full max-w-[430px] flex-col border-l border-slate-900/12 bg-[#F5F6F3]/95 shadow-xl backdrop-blur-md tc-panel-enter">
-      {/* Clean Header + Language Switcher */}
-      <div className="border-b border-slate-900/10 bg-white/90 px-4 py-3 space-y-2.5">
+    <div className="fixed inset-y-0 right-0 z-50 flex w-full max-w-[440px] flex-col border-l border-[#705236]/22 bg-[#F7F2E8]/98 shadow-2xl backdrop-blur-xl tc-panel-enter">
+      {/* Header */}
+      <div className="border-b border-[#705236]/15 bg-[#FFFCF5] px-4 py-3.5 space-y-3">
         <div className="flex items-center justify-between">
-          <div>
-            <div className="flex items-center gap-2">
-              <h2 className="font-serif text-lg font-medium text-slate-900">Ved</h2>
-              <span className="inline-flex items-center gap-1 rounded-full border border-[#0F4C5C]/20 bg-[#EDF3F5] px-2 py-0.5 text-[10px] font-medium text-[#0F4C5C]">
-                <ShieldCheck className="h-3 w-3" />
-                Grounded
-              </span>
+          <div className="flex items-center gap-2.5">
+            <img src="/truecost-mark.png" alt="TrueCost" className="h-8 w-8 object-contain" />
+            <div>
+              <div className="flex items-center gap-2">
+                <h2 className="font-serif text-lg font-semibold text-[#231811]">Ved</h2>
+                <span className="inline-flex items-center gap-1 rounded-full border border-[#1E4D3B]/25 bg-[#E7F2EC] px-2 py-0.5 text-[10px] font-semibold text-[#1E4D3B]">
+                  <ShieldCheck className="h-3 w-3" />
+                  Grounded RAG
+                </span>
+              </div>
+              {activeProgramLabel && (
+                <p className="mt-0.5 max-w-[260px] truncate text-[11px] text-[#7D6B5A]">
+                  Context: {activeProgramLabel}
+                </p>
+              )}
             </div>
-            {activeProgramLabel && (
-              <p className="mt-0.5 truncate max-w-[290px] text-[11px] text-slate-500">
-                Context: {activeProgramLabel}
-              </p>
-            )}
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="rounded-lg border border-slate-900/10 bg-white p-1.5 text-slate-500 hover:text-slate-900"
+            className="rounded-full border border-[#705236]/20 bg-[#EFE7D8]/70 p-1.5 text-[#5E4B3B] hover:bg-[#1E4D3B] hover:text-white"
             aria-label="Close Ved drawer"
           >
             <X className="h-4 w-4" />
@@ -198,10 +200,10 @@ export function VedDrawer({
         </div>
 
         <div className="flex items-center justify-between">
-          <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+          <span className="text-[10px] font-semibold uppercase tracking-wider text-[#8C5E35]">
             Language
           </span>
-          <div className="inline-flex rounded-lg border border-slate-900/10 bg-[#F5F6F3] p-0.5 text-[11px]">
+          <div className="inline-flex rounded-full border border-[#705236]/18 bg-[#EFE7D8]/75 p-0.5 text-[11px]">
             {(
               [
                 ["auto", "Auto"],
@@ -214,10 +216,10 @@ export function VedDrawer({
                 key={code}
                 type="button"
                 onClick={() => setLanguage(code)}
-                className={`rounded-md px-2.5 py-0.5 font-medium tc-transition ${
+                className={`rounded-full px-2.5 py-0.5 font-medium tc-transition ${
                   language === code
-                    ? "bg-[#0F4C5C] text-white"
-                    : "text-slate-600 hover:text-slate-900"
+                    ? "bg-[#1E4D3B] text-[#FDF8EE]"
+                    : "text-[#5E4B3B] hover:text-[#231811]"
                 }`}
               >
                 {label}
@@ -237,17 +239,17 @@ export function VedDrawer({
             <div
               className={`max-w-[92%] rounded-2xl border px-3.5 py-2.5 text-xs leading-relaxed ${
                 m.role === "user"
-                  ? "border-[#1B4332] bg-[#1B4332] text-white"
+                  ? "border-[#1E4D3B] bg-[#1E4D3B] text-[#FDF8EE]"
                   : m.refused
-                  ? "border-[#8C6112]/30 bg-[#FAF5E8] text-slate-800"
-                  : "border-slate-900/10 bg-white text-slate-700"
+                  ? "border-[#A67322]/32 bg-[#FBF1DE] text-[#493829]"
+                  : "border-[#705236]/16 bg-[#FFFCF5] text-[#493829]"
               }`}
             >
               {m.role === "user" ? m.text : renderRichText(m.text)}
 
               {m.role === "assistant" && m.citations && m.citations.length > 0 && (
-                <div className="mt-2.5 border-t border-slate-900/10 pt-2 space-y-1">
-                  <p className="text-[10px] font-semibold uppercase tracking-wide text-slate-400">
+                <div className="mt-2.5 border-t border-[#705236]/15 pt-2 space-y-1">
+                  <p className="text-[10px] font-semibold uppercase tracking-wide text-[#8C5E35]">
                     Cited Sources
                   </p>
                   {m.citations.slice(0, 3).map((c) => (
@@ -256,10 +258,10 @@ export function VedDrawer({
                       href={c.source_url}
                       target="_blank"
                       rel="noreferrer"
-                      className="flex items-center justify-between gap-2 rounded-lg bg-[#F5F6F3] px-2 py-1 text-[10px] text-slate-600 hover:text-[#1B4332]"
+                      className="flex items-center justify-between gap-2 rounded-lg border border-[#705236]/14 bg-[#F5EFE4] px-2.5 py-1 text-[10px] text-[#5E4B3B] hover:border-[#1E4D3B]/40 hover:text-[#1E4D3B]"
                     >
                       <span className="truncate">{c.source_name}</span>
-                      <span className="flex shrink-0 items-center gap-1 tabular-nums text-slate-400">
+                      <span className="flex shrink-0 items-center gap-1 tabular-nums text-[#7D6B5A]">
                         {c.last_updated}
                         <ExternalLink className="h-2.5 w-2.5" />
                       </span>
@@ -273,23 +275,23 @@ export function VedDrawer({
 
         {loading && (
           <div className="flex justify-start">
-            <div className="rounded-2xl border border-slate-900/10 bg-white px-3.5 py-2.5 text-xs text-slate-500">
-              Retrieving cited figures...
+            <div className="flex items-center gap-2 rounded-2xl border border-[#705236]/16 bg-[#FFFCF5] px-3.5 py-2.5 text-xs text-[#5E4B3B]">
+              <div className="h-3 w-3 animate-spin rounded-full border-2 border-[#C8BBA4] border-t-[#1E4D3B]" />
+              <span>Consulting cited figures...</span>
             </div>
           </div>
         )}
 
         {error && (
-          <div className="flex items-start gap-2 rounded-xl border border-[#8F2D2D]/25 bg-[#F9EFEF] p-2.5 text-xs text-[#8F2D2D]">
+          <div className="flex items-start gap-2 rounded-xl border border-[#993333]/30 bg-[#F8EAE8] p-2.5 text-xs text-[#7C2323]">
             <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
             <span>{error}</span>
           </div>
         )}
 
-        {/* 3 Grounded Degree-Tailored Starter Prompts */}
         {messages.length <= 1 && (
-          <div className="pt-2 space-y-1.5">
-            <p className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+          <div className="pt-2 space-y-2">
+            <p className="text-[10px] font-semibold uppercase tracking-wider text-[#8C5E35]">
               Suggested for {activeDegreeLevel}
             </p>
             {starterPrompts.map((q) => (
@@ -297,7 +299,7 @@ export function VedDrawer({
                 key={q}
                 type="button"
                 onClick={() => handleSend(q)}
-                className="block w-full rounded-xl border border-slate-900/10 bg-white px-3.5 py-2.5 text-left text-xs text-slate-700 tc-transition hover:border-[#0F4C5C]/40 hover:text-[#0F4C5C]"
+                className="block w-full rounded-xl border border-[#705236]/18 bg-[#FFFCF5] px-3.5 py-2.5 text-left text-xs text-[#493829] tc-transition hover:border-[#1E4D3B]/50 hover:bg-[#E7F2EC]/70 hover:text-[#1E4D3B]"
               >
                 {q}
               </button>
@@ -308,29 +310,27 @@ export function VedDrawer({
         <div ref={endRef} />
       </div>
 
-      {/* Persistent Disclaimer */}
-      <div className="border-t border-slate-900/10 bg-[#FAF5E8]/65 px-4 py-2 text-[10px] leading-snug text-[#8C6112]">
+      <div className="border-t border-[#705236]/15 bg-[#FBF1DE]/80 px-4 py-2 text-[10px] leading-snug text-[#7A4F12]">
         <strong>Educational Guidance Only:</strong> Not licensed financial, legal, or immigration advice.
       </div>
 
-      {/* Input */}
       <form
         onSubmit={(e) => {
           e.preventDefault();
           handleSend();
         }}
-        className="flex items-center gap-2 border-t border-slate-900/10 bg-white px-3 py-2.5"
+        className="flex items-center gap-2 border-t border-[#705236]/15 bg-[#FFFCF5] px-3 py-3"
       >
         <input
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder="Ask in English, Hindi, or Punjabi..."
-          className="flex-1 rounded-xl border border-slate-900/15 bg-[#F5F6F3] px-3 py-2 text-xs text-slate-900 outline-none focus:border-[#0F4C5C] focus:bg-white"
+          className="flex-1 rounded-full border border-[#705236]/22 bg-[#F5EFE4] px-4 py-2 text-xs text-[#231811] placeholder:text-[#7D6B5A] outline-none focus:border-[#1E4D3B] focus:bg-white"
         />
         <button
           type="submit"
           disabled={loading || !input.trim()}
-          className="inline-flex items-center justify-center rounded-xl bg-[#0F4C5C] p-2 text-white tc-transition hover:bg-[#0B3B48] disabled:opacity-50"
+          className="brand-btn inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full disabled:opacity-50"
           aria-label="Send message to Ved"
         >
           <Send className="h-4 w-4" />

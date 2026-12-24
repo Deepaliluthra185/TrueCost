@@ -15,11 +15,11 @@ interface ProvenanceBadgeProps {
 }
 
 const CONFIDENCE_STYLE: Record<ConfidenceLevel, string> = {
-  Official: "bg-[#ECF5F1] text-[#1E6B52] border-[#1E6B52]/20",
-  Government: "bg-[#EDF3F5] text-[#0F4C5C] border-[#0F4C5C]/20",
-  "Bank Schedule": "bg-slate-100 text-slate-700 border-slate-900/15",
-  "Alumni Verified": "bg-[#ECF5F1] text-[#1E6B52] border-[#1E6B52]/20",
-  Estimate: "bg-[#FAF5E8] text-[#8C6112] border-[#8C6112]/25",
+  Official: "bg-[#E7F2EC] text-[#1A4D38] border-[#1A4D38]/25",
+  Government: "bg-[#EFE7D8] text-[#5E4B3B] border-[#8C5E35]/28",
+  "Bank Schedule": "bg-[#F5EFE4] text-[#493829] border-[#705236]/22",
+  "Alumni Verified": "bg-[#E7F2EC] text-[#1A4D38] border-[#1A4D38]/25",
+  Estimate: "bg-[#FBF1DE] text-[#7A4F12] border-[#A67322]/30",
 };
 
 export function ProvenanceBadge({
@@ -38,7 +38,7 @@ export function ProvenanceBadge({
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className={`inline-flex items-center gap-1.5 rounded border px-2 py-0.5 text-[11px] font-medium tc-transition hover:opacity-85 ${CONFIDENCE_STYLE[confidenceLevel]}`}
+        className={`inline-flex items-center gap-1.5 rounded-full border px-2 py-0.5 text-[10px] font-medium tc-transition hover:opacity-85 ${CONFIDENCE_STYLE[confidenceLevel]}`}
         title={`View source citation: ${sourceName}`}
       >
         <ShieldCheck className="h-3 w-3 shrink-0" />
@@ -55,34 +55,34 @@ export function ProvenanceBadge({
       )}
 
       {open && (
-        <div className="absolute left-0 top-full z-50 mt-1.5 w-72 rounded-md border border-slate-900/15 bg-white p-3 text-left shadow-sm">
+        <div className="absolute left-0 top-full z-50 mt-2 w-72 rounded-2xl border border-[#705236]/25 bg-[#FFFCF5] p-3.5 text-left shadow-xl">
           <div className="flex items-start justify-between gap-2">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-[#8C5E35]">
               Source Provenance
             </span>
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="text-[11px] text-slate-400 hover:text-slate-700"
+              className="text-[11px] text-[#7D6B5A] hover:text-[#231811]"
             >
               Close
             </button>
           </div>
-          <p className="mt-1.5 text-xs font-medium text-slate-900 leading-snug">
+          <p className="mt-1.5 text-xs font-semibold text-[#231811] leading-snug">
             {sourceName}
           </p>
-          <div className="mt-1.5 flex items-center gap-2 text-[11px] text-slate-500 tabular-nums">
+          <div className="mt-1 flex items-center gap-2 text-[11px] text-[#5E4B3B] tabular-nums">
             <span>{confidenceLevel}</span>
             <span>·</span>
             <span>Updated {lastUpdated}</span>
           </div>
           {verificationStatus && (
-            <p className="mt-1.5 rounded border border-slate-900/10 bg-[#F6F7F5] px-2 py-1 text-[10px] text-slate-600">
+            <p className="mt-2 rounded-lg border border-[#705236]/15 bg-[#F5EFE4] px-2 py-1 text-[10px] text-[#5E4B3B]">
               {verificationStatus}
             </p>
           )}
           {methodologyNote && (
-            <p className="mt-2 text-[11px] leading-relaxed text-slate-600">
+            <p className="mt-2 text-[11px] leading-relaxed text-[#5E4B3B]">
               {methodologyNote}
             </p>
           )}
@@ -90,7 +90,7 @@ export function ProvenanceBadge({
             href={sourceUrl}
             target="_blank"
             rel="noreferrer"
-            className="mt-2.5 inline-flex items-center gap-1 text-[11px] font-medium text-[#1B4332] hover:underline"
+            className="mt-2.5 inline-flex items-center gap-1 text-[11px] font-semibold text-[#1E4D3B] hover:underline"
           >
             <span>Open official source</span>
             <ExternalLink className="h-3 w-3" />
