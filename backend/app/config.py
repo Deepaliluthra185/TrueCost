@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 
 def _resolve_root_dir() -> Path:
     here = Path(__file__).resolve()
-    # Flat deploy bundle (embarko-app/app/config.py -> embarko-app/)
+    # Flat deploy bundle fallback
     if (here.parent.parent / "database" / "seeds").is_dir():
         return here.parent.parent
     # Monorepo layout (truecost/backend/app/config.py -> truecost/)

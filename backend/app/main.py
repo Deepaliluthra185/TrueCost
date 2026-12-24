@@ -45,7 +45,7 @@ def health_check() -> dict:
     }
 
 
-# Serve static Next.js export on single-process deployments (e.g., Embarko)
+# Serve static Next.js export on single-process deployments
 _STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
 if _STATIC_DIR.is_dir():
     app.mount("/", StaticFiles(directory=str(_STATIC_DIR), html=True), name="static")

@@ -40,9 +40,7 @@ truecost/
 ## Quick Start
 
 ### 1. Environment Configuration
-```bash
-cp .env.example .env
-```
+Create a local `.env` file (optional) with `LLM_PROVIDER=gemini`, `LLM_MODEL=gemini-3.5-flash-lite`, and `LLM_API_KEY=<your-key>` if enabling live LLM responses for Ved. On Render, set these directly in the service's **Environment** settings.
 No API keys are required to run locally:
 - Without `DATABASE_URL`, the backend seeds and runs against a local SQLite mirror matching `001_initial_schema.sql`.
 - Without `LLM_API_KEY`, **Ved** runs in strict **deterministic RAG-grounded mode** across English, Hindi, and Punjabi. To enable an OpenAI-compatible or Anthropic model, configure `LLM_PROVIDER` and `LLM_API_KEY` in `.env`.

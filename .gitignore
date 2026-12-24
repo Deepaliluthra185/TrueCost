@@ -26,6 +26,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Embarko local deploy packaging artifacts
-embarko-app/
+# Local deploy / archive artifacts
 *.tar.gz
